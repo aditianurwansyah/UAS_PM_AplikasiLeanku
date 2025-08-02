@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "344357229078",
+    "project_id": "leanku",
+    "storage_bucket": "leanku.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344357229078:android:a19d3f652a59a7f0ee5b37",
+        "android_client_info": {
+          "package_name": "com.example.projectmobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344357229078-p03k01k7l3ngm2pmsloeafh0r6fhjgq0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.projectmobile",
+            "certificate_hash": "814b8b51c7104a74dac1b09778c34a731613874b"
+          }
+        },
+        {
+          "client_id": "344357229078-be5b2atkr6ivvq29nicpl0k2vba3lbuc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBE3cv44MlO-3LQh3x-isLP6_rfBSfwSY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344357229078-be5b2atkr6ivvq29nicpl0k2vba3lbuc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
